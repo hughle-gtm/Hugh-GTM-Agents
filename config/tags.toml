@@ -1,0 +1,77 @@
+# Namespaced ABM tags. In an exclusive namespace the FIRST matching rule wins, so order matters.
+# Conditions are field__op with op one of: eq, in, gte, lt, has. All conditions in a rule must hold.
+# stage: and intent: tags are added by the scorer, not here.
+exclusive_namespaces = ["tier", "seg", "stage", "play"]
+intent_tag_min_score = 50
+
+[[rule]]
+id = "tier-1"
+tag = "tier:1"
+when = { fit__gte = 85, employees__gte = 1000 }
+
+[[rule]]
+id = "tier-2"
+tag = "tier:2"
+when = { fit__gte = 60 }
+
+[[rule]]
+id = "tier-3"
+tag = "tier:3"
+when = { fit__gte = 1 }
+
+[[rule]]
+id = "seg-fintech"
+tag = "seg:fintech"
+when = { industry__eq = "fintech" }
+
+[[rule]]
+id = "seg-healthcare"
+tag = "seg:healthcare"
+when = { industry__eq = "healthcare" }
+
+[[rule]]
+id = "seg-software"
+tag = "seg:software"
+when = { industry__in = ["saas", "ecommerce"] }
+
+[[rule]]
+id = "tech-pagerduty"
+tag = "tech:pagerduty"
+when = { tech__has = "pagerduty" }
+
+# Plays: what we do with the account next.
+[[rule]]
+id = "play-sales-now"
+tag = "play:sales-now"
+when = { crm_status__eq = "prospect", stage__eq = "mqa", fit__gte = 60 }
+
+[[rule]]
+id = "play-displace"
+tag = "play:displace-pagerduty"
+when = { crm_status__eq = "prospect", tech__has = "pagerduty", stage__in = ["engaged", "aware"] }
+
+[[rule]]
+id = "play-air-cover"
+tag = "play:air-cover"
+when = { stage__eq = "opportunity" }
+
+[[rule]]
+id = "play-warm-up"
+tag = "play:warm-up"
+when = { crm_status__eq = "prospect", fit__gte = 60, stage__in = ["unaware", "aware"] }
+
+# Suppression: any sup: tag keeps the account out of every acquisition audience, immediately.
+[[rule]]
+id = "sup-customer"
+tag = "sup:customer"
+when = { crm_status__eq = "customer" }
+
+[[rule]]
+id = "sup-competitor"
+tag = "sup:competitor"
+when = { crm_status__eq = "competitor" }
+
+[[rule]]
+id = "sup-disqualified"
+tag = "sup:disqualified"
+when = { fit__lt = 1 }

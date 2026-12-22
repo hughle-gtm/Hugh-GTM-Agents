@@ -1,0 +1,8 @@
+opp_id,domain,created,amount,status,qualified
+opp-001,ironvale.example,2026-11-24,64000,open,yes
+opp-002,bluefinpayments.example,2026-12-03,38000,open,yes
+opp-003,hollishealth.example,2026-11-12,120000,open,yes
+opp-004,everline.example,2026-11-05,52000,won,yes
+opp-005,summitcart.example,2026-11-17,24000,won,yes
+opp-006,pagewellbank.example,2026-10-31,88000,won,yes
+opp-007,tinderboxgames.example,2026-11-27,15000,lost,no

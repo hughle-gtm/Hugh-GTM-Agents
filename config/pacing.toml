@@ -1,0 +1,6 @@
+tolerance_pct = 7               # within 7% of plan counts as on pace
+max_step_pct = 20               # biggest single move, up or down
+cooldown_days = 4               # leave a campaign alone after a budget change
+efficiency_window_days = 28
+max_cpa_ratio_to_scale = 1.0    # only add budget when cost per conversion is at or under target
+min_utilisation = 0.85          # below this the budget isn't the limit, so raising it does nothing

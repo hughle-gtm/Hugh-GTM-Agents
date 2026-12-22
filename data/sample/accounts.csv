@@ -1,0 +1,35 @@
+domain,name,industry,employees,region,tech,crm_status,prev_stage,alias_domains,est_reach
+quillbank.example,Quillbank,fintech,2400,US,kubernetes|pagerduty,prospect,engaged,quillbank-group.example,200
+harborpay.example,Harborpay,fintech,1800,US,kubernetes|datadog,prospect,mqa,,150
+medlantern.example,Medlantern,healthcare,5200,US,pagerduty,prospect,aware,,433
+fernhollowhealth.example,Fernhollow Health,healthcare,3100,US,datadog,prospect,aware,,258
+cartwheel.example,Cartwheel,ecommerce,1200,US,kubernetes|pagerduty,prospect,engaged,,100
+stackmoor.example,Stackmoor,saas,900,US,kubernetes|datadog,prospect,engaged,,75
+larkfieldsystems.example,Larkfield Systems,saas,640,CA,pagerduty,prospect,engaged,,53
+brightledger.example,Brightledger,fintech,4100,UK,kubernetes,prospect,aware,,341
+pinecrestclinics.example,Pinecrest Clinics,healthcare,7800,US,none,prospect,unaware,,650
+tidewatergoods.example,Tidewater Goods,ecommerce,2600,US,datadog,prospect,aware,tidewatergoods-group.example,216
+orbitdesk.example,Orbitdesk,saas,350,US,pagerduty,prospect,aware,,29
+mapleforge.example,Mapleforge,saas,1500,CA,kubernetes,prospect,unaware,,125
+copperlinebank.example,Copperline Bank,fintech,8800,US,pagerduty|datadog,prospect,engaged,,733
+wrenhouse.example,Wrenhouse,ecommerce,480,UK,kubernetes,prospect,unaware,,40
+saltmarshlabs.example,Saltmarsh Labs,saas,260,US,datadog,prospect,unaware,,21
+verdantcare.example,Verdant Care,healthcare,1900,US,kubernetes,prospect,mqa,,158
+northquay.example,Northquay,fintech,720,DE,kubernetes,prospect,aware,,60
+umberworks.example,Umberworks,saas,5400,US,datadog,prospect,unaware,,450
+kestrelretail.example,Kestrel Retail,ecommerce,9400,US,pagerduty,prospect,aware,kestrelretail-group.example,783
+junipervale.example,Juniper Vale,healthcare,420,CA,none,prospect,unaware,,35
+slatebridge.example,Slatebridge,fintech,1300,US,none,prospect,unaware,,108
+foxglovemedia.example,Foxglove Media,media,1100,US,datadog,prospect,unaware,,91
+grainmilllogistics.example,Grainmill Logistics,logistics,3300,US,kubernetes,prospect,unaware,,275
+tinderboxgames.example,Tinderbox Games,gaming,600,US,kubernetes|pagerduty,prospect,aware,,50
+oakhurstfreight.example,Oakhurst Freight,logistics,90,US,none,prospect,unaware,,20
+pebbleagency.example,Pebble Agency,agency,45,US,none,prospect,unaware,,20
+westmerecollege.example,Westmere College,education,2200,US,datadog,prospect,unaware,,183
+ironvale.example,Ironvale,saas,2100,US,kubernetes|datadog,prospect,opportunity,ironvale-group.example,175
+bluefinpayments.example,Bluefin Payments,fintech,950,US,pagerduty,prospect,opportunity,,79
+hollishealth.example,Hollis Health,healthcare,6100,US,pagerduty,prospect,opportunity,,508
+everline.example,Everline,saas,1700,US,kubernetes,customer,customer,,141
+summitcart.example,Summit Cart,ecommerce,830,US,datadog,customer,customer,,69
+pagewellbank.example,Pagewell Bank,fintech,2900,UK,kubernetes,customer,customer,,241
+alertsmith.example,Alertsmith,saas,400,US,kubernetes,competitor,aware,,33

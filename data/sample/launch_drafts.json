@@ -1,0 +1,95 @@
+[
+  {
+    "name": "abm_li_t1_fintech_engaged_roi-guide_202701",
+    "platform": "linkedin",
+    "daily_budget": 120,
+    "starting_status": "paused",
+    "locations": [
+      "US",
+      "CA"
+    ],
+    "conversion_goal": "demo_request",
+    "exclusions": [
+      "customers",
+      "competitors",
+      "employees"
+    ],
+    "audience_reach": 2400,
+    "audience_expansion": false,
+    "partner_network": false,
+    "ads": [
+      {
+        "id": "v1",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_fintech_engaged_roi-guide_202701&utm_content=v1"
+      },
+      {
+        "id": "v2",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_fintech_engaged_roi-guide_202701&utm_content=v2"
+      },
+      {
+        "id": "v8",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_fintech_engaged_roi-guide_202701&utm_content=v8"
+      }
+    ]
+  },
+  {
+    "name": "ABM StackAdapt Fintech Jan",
+    "platform": "stackadapt",
+    "daily_budget": 900,
+    "starting_status": "active",
+    "locations": [
+      "US",
+      "CA"
+    ],
+    "conversion_goal": "",
+    "exclusions": [
+      "competitors"
+    ],
+    "audience_reach": 2400,
+    "audience_expansion": false,
+    "partner_network": false,
+    "ads": [
+      {
+        "id": "n1",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=stackadapt&utm_medium=display&utm_campaign=ABM StackAdapt Fintech Jan&utm_content=n1"
+      },
+      {
+        "id": "n2",
+        "url": "http://lanternbase-promo.example/lp?utm_source=stackadapt"
+      }
+    ]
+  },
+  {
+    "name": "abm_li_t1_healthcare_opportunity_customer-proof_202701",
+    "platform": "linkedin",
+    "daily_budget": 120,
+    "starting_status": "paused",
+    "locations": [
+      "US",
+      "CA"
+    ],
+    "conversion_goal": "demo_request",
+    "exclusions": [
+      "customers",
+      "competitors",
+      "employees"
+    ],
+    "audience_reach": 140,
+    "audience_expansion": false,
+    "partner_network": false,
+    "ads": [
+      {
+        "id": "v1",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_healthcare_opportunity_customer-proof_202701&utm_content=v1"
+      },
+      {
+        "id": "v2",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_healthcare_opportunity_customer-proof_202701&utm_content=v2"
+      },
+      {
+        "id": "v9",
+        "url": "https://www.lanternbase.example/lp/roi-guide?utm_source=linkedin&utm_medium=paid_social&utm_campaign=abm_li_t1_healthcare_opportunity_customer-proof_202701&utm_content=v9"
+      }
+    ]
+  }
+]

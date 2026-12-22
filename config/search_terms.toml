@@ -1,0 +1,6 @@
+target_cpa = 220
+waste_cpa_multiple = 1.5
+promote_min_conversions = 2
+wrong_intent_phrases = ["jobs", "salary", "free", "definition", "meaning", "certification", "course", "template", "reddit"]
+# Never blocked automatically, whatever they cost.
+protected_phrases = ["lanternbase", "incident response software", "on call software", "pagerduty alternative"]

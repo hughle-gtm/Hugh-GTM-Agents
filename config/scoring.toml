@@ -1,0 +1,46 @@
+# Total = fit x 0.35 + engagement x 0.45 + intent x 0.20. Each part runs 0-100.
+[weights]
+fit = 0.35
+engagement = 0.45
+intent = 0.20
+
+[fit]
+icp_industries = ["fintech", "saas", "healthcare", "ecommerce"]
+industry_points = 35
+employees_min = 200
+employees_max = 10000
+size_points = 25
+icp_tech = ["kubernetes", "datadog", "pagerduty"]
+tech_points = 25
+icp_regions = ["US", "CA", "UK"]
+region_points = 15
+disqualified_industries = ["agency", "education"]   # score is forced to 0
+
+[engagement]
+window_days = 90
+saturation = 60                    # raw points where the score reaches 63; higher makes 100 harder to reach
+breadth_bonus_per_person = 0.15    # a buying group beats one keen person
+breadth_max_extra_people = 4
+
+# Half-life: days until a signal is worth half. A demo request stays warm longer than a page view.
+[signals]
+page_view        = { weight = 1,  half_life_days = 7 }
+docs_view        = { weight = 3,  half_life_days = 10 }
+ad_click         = { weight = 3,  half_life_days = 7 }
+pricing_view     = { weight = 7,  half_life_days = 14 }
+content_download = { weight = 8,  half_life_days = 21 }
+webinar_attended = { weight = 14, half_life_days = 30 }
+signup           = { weight = 25, half_life_days = 30 }
+demo_request     = { weight = 40, half_life_days = 45 }
+
+[intent]
+half_life_days = 14
+topics = ["incident-response", "on-call-management", "observability"]
+
+[stages]
+mqa_total = 65
+mqa_engagement = 50
+mqa_people = 2
+mqa_exit_total = 55                # must fall this far before an MQA is downgraded
+engaged_engagement = 30
+aware_engagement = 5

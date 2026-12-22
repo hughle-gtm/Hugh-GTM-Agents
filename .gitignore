@@ -1,0 +1,8 @@
+out/
+data/private/
+.env
+KILL_SWITCH
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

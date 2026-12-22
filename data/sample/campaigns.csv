@@ -1,0 +1,11 @@
+campaign_id,platform,name,status,daily_budget,monthly_budget,target_cpa,last_budget_change
+1001,google,search_ga_all_all_all_incident-software_202612,active,220,6800,220,2026-11-25
+1002,google,search_ga_all_all_all_pagerduty-alternative_202612,active,140,6000,220,2026-11-30
+1003,google,search_ga_all_all_all_brand_202612,active,40,1240,60,2026-11-05
+2001,linkedin,abm_li_t1_fintech_engaged_roi-guide_202612,active,180,4300,400,2026-12-03
+2002,linkedin,abm_li_t1_healthcare_aware_downtime-report_202612,active,150,6200,350,2026-11-27
+2003,linkedin,abm_li_t1_software_opportunity_customer-proof_202612,active,60,2500,400,2026-12-13
+3001,stackadapt,abm_sa_t2_software_unaware_downtime-report_202612,active,110,3400,300,2026-11-20
+3002,stackadapt,abm_sa_t1_fintech_unaware_ctv-story_202612,active,90,3600,300,2026-11-20
+4001,meta,abm_me_t2_software_aware_webinar_202612,active,45,1400,150,2026-11-15
+5001,reddit,brand_rd_all_software_aware_on-call-stories_202612,active,50,1550,200,2026-11-15

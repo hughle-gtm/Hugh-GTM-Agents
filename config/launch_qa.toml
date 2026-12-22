@@ -1,0 +1,28 @@
+name_fields = ["program", "platform", "tier", "segment", "stage", "offer", "yyyymm"]
+allowed_domains = ["lanternbase.example", "www.lanternbase.example"]
+required_exclusions = ["customers", "competitors", "employees"]
+max_daily_budget = 500
+min_ads = 3
+min_abm_reach = 300
+conversion_goals = ["demo_request", "signup", "content_download", "webinar_attended"]   # never a page view
+
+# The only words allowed in each part of a campaign name. Add yours here.
+[name_values]
+program = ["abm", "search", "brand", "event"]
+tier = ["t1", "t2", "t3", "all"]
+segment = ["fintech", "healthcare", "software", "all"]
+stage = ["unaware", "aware", "engaged", "mqa", "opportunity", "all"]
+
+[platform_codes]
+google = "ga"
+linkedin = "li"
+stackadapt = "sa"
+meta = "me"
+reddit = "rd"
+
+[utm_medium]
+google = "cpc"
+linkedin = "paid_social"
+meta = "paid_social"
+reddit = "paid_social"
+stackadapt = "programmatic"

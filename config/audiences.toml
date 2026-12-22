@@ -1,0 +1,45 @@
+# An account joins when it holds every tag in `all` and at least one in `any` (if given).
+suppress_tags = ["sup:customer", "sup:competitor", "sup:disqualified"]
+exit_grace_days = 14       # days an account may stop qualifying before it is removed
+
+# min_reach values are planning floors; confirm the current minimum for each platform and format.
+[[audience]]
+id = "li-tier1-warm"
+name = "LinkedIn: tier 1, engaged or sales-ready"
+platform = "linkedin"
+key = "domain"
+all = ["tier:1"]
+any = ["stage:engaged", "stage:mqa"]
+min_reach = 300
+
+[[audience]]
+id = "sa-warm-up"
+name = "StackAdapt: good fit, not aware yet"
+platform = "stackadapt"
+key = "domain"
+all = ["play:warm-up"]
+min_reach = 1000
+
+[[audience]]
+id = "li-air-cover"
+name = "LinkedIn: open opportunities"
+platform = "linkedin"
+key = "domain"
+all = ["stage:opportunity"]
+min_reach = 300
+
+[[audience]]
+id = "ga-warm-contacts"
+name = "Google: known contacts at warm accounts"
+platform = "google"
+key = "email"
+any = ["stage:engaged", "stage:mqa", "stage:opportunity"]
+min_reach = 100
+
+[[audience]]
+id = "meta-displace"
+name = "Meta: contacts at PagerDuty accounts"
+platform = "meta"
+key = "email"
+all = ["play:displace-pagerduty"]
+min_reach = 100

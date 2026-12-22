@@ -1,0 +1,73 @@
+[
+  {
+    "id": "v1",
+    "format": "linkedin_single_image",
+    "angle": "proof",
+    "proof_id": "everline-mttr",
+    "fields": {
+      "intro": "Everline's on-call team was drowning in alerts. 90 days later, time to respond was down 38%. Here's what they changed first.",
+      "headline": "Everline cut time to respond by 38%"
+    }
+  },
+  {
+    "id": "v2",
+    "format": "linkedin_single_image",
+    "angle": "data",
+    "proof_id": "downtime-survey",
+    "fields": {
+      "intro": "We asked 420 engineers about their last month on call. 61% were paged at night. See how your rota compares.",
+      "headline": "The night-shift nobody signed up for"
+    }
+  },
+  {
+    "id": "v3",
+    "format": "linkedin_single_image",
+    "angle": "hype",
+    "proof_id": "",
+    "fields": {
+      "intro": "Unlock the best incident response platform, trusted by 5000 teams.",
+      "headline": "Revolutionary incident response"
+    }
+  },
+  {
+    "id": "v4",
+    "format": "google_rsa",
+    "angle": "category",
+    "proof_id": "",
+    "fields": {
+      "headline": "Incident Response Software",
+      "description": "Page the right engineer, open the right runbook and keep a timeline. Book a demo.",
+      "path": "on-call"
+    }
+  },
+  {
+    "id": "v5",
+    "format": "google_rsa",
+    "angle": "switch",
+    "proof_id": "",
+    "fields": {
+      "headline": "A Simpler PagerDuty Alternative For Teams",
+      "description": "Move your schedules over in an afternoon. See the side-by-side comparison."
+    }
+  },
+  {
+    "id": "v6",
+    "format": "stackadapt_native",
+    "angle": "proof",
+    "proof_id": "summit-savings",
+    "fields": {
+      "headline": "Summit Cart saved $210000 a year",
+      "body": "See what changed when one team owned incidents end to end."
+    }
+  },
+  {
+    "id": "v7",
+    "format": "linkedin_single_image",
+    "angle": "proof",
+    "proof_id": "everline-mttr",
+    "fields": {
+      "intro": "Everline's on-call team was drowning in alerts. 90 days later, time to respond was down 38%. Here's what they changed.",
+      "headline": "Everline cut time to respond 38%"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+creative_id,campaign_id,platform,headline,angle,launched,frequency_7d
+cr-01,2001,linkedin,Your on-call rota is a retention problem,pain,2026-11-11,4.6
+cr-02,2001,linkedin,What an hour of downtime costs a bank,cost,2026-11-11,2.1
+cr-03,2002,linkedin,The 2026 healthcare downtime report,report,2026-11-15,2.8
+cr-04,2003,linkedin,How Everline cut its time to respond,proof,2026-11-17,5.2
+cr-05,3001,stackadapt,Incidents don't wait for stand-up,pain,2026-11-05,8.3
+cr-06,3001,stackadapt,Read the downtime report,report,2026-11-05,3.0
+cr-07,4001,meta,Live: a fire drill for your on-call team,event,2026-12-05,2.2
+cr-08,5001,reddit,Tell us your worst 3am page,community,2026-11-20,1.9

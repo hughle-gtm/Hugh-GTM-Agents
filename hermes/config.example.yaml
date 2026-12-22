@@ -1,0 +1,26 @@
+# Parts to copy into ~/.hermes/config.yaml. Format per hermesagent.com/docs, December 2026.
+# Keys belong in ~/.hermes/.env. Never put them here.
+
+skills:
+  external_dirs:
+    - ~/Hugh-GTM-Agents/skills
+
+# Any endpoint that speaks the OpenAI format: a hosted provider, a router, or a model on your own machine.
+model:
+  provider: custom
+  base_url: https://YOUR-PROVIDER.example/v1
+  key_env: LLM_API_KEY
+  default: your-model-name          # for example a GLM or Kimi model; use your provider's exact id
+
+mcp_servers:
+  google-ads:                       # Google's official server. Read-only by design
+    command: pipx
+    args: ["run", "--spec", "git+https://github.com/googleads/google-ads-mcp.git", "google-ads-mcp"]
+    env:
+      GOOGLE_PROJECT_ID: "${GOOGLE_PROJECT_ID}"
+      GOOGLE_APPLICATION_CREDENTIALS: "${GOOGLE_APPLICATION_CREDENTIALS}"
+
+timezone: America/Chicago           # scheduled jobs use this
+
+approvals:
+  cron_mode: deny                   # a scheduled run can't approve a risky command by itself

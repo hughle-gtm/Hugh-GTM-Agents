@@ -1,0 +1,6 @@
+history_days = 28
+min_history_days = 14
+z_threshold = 3.5
+min_change_pct = 40             # statistically odd but tiny moves aren't worth an alert
+tracking_window_days = 4
+tracking_min_expected = 4       # only call a tracking break when zero is very unlikely

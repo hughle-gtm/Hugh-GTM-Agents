@@ -1,0 +1,44 @@
+# What agents may do alone. autonomy is one of:
+#   auto     goes ahead inside the limits below, and is logged
+#   approve  waits for a named person
+#   blocked  never happens through this system
+# An action type that isn't listed is blocked.
+
+[global]
+kill_switch_file = "KILL_SWITCH"          # create this file in the repo root and nothing is rendered
+max_daily_budget_per_campaign = 500
+proposal_expiry_hours = 48
+
+[actions.audience_sync]
+autonomy = "auto"
+max_auto_churn_pct = 40                   # a bigger swing usually means upstream data broke, so a person looks
+small_change_accounts = 3                 # up to this many accounts is fine whatever the percentage
+
+[actions.consent_removal]                 # someone withdrew consent: never make that wait
+autonomy = "auto"
+
+[actions.creative_refresh_brief]
+autonomy = "auto"
+
+[actions.add_negative]
+autonomy = "auto"
+
+[actions.add_keyword]
+autonomy = "approve"
+
+[actions.budget_increase]
+autonomy = "approve"
+max_change_pct = 20
+
+[actions.budget_decrease]
+autonomy = "approve"
+max_change_pct = 20
+
+[actions.pause_campaign]
+autonomy = "approve"
+
+[actions.launch_campaign]
+autonomy = "approve"
+
+[actions.delete_campaign]
+autonomy = "blocked"

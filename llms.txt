@@ -1,0 +1,35 @@
+# Hugh GTM Agents
+
+> Example AI agents and skills for B2B demand generation: company de-anonymization, ABM scoring and tagging, dynamic ad audiences, creative refresh, launch QA, budget pacing, anomaly checks, search terms and pipeline reporting. Runs on made-up data.
+
+Copyright (c) 2026 Hugh Le, MIT License. Independent personal project: see [NOTICE](NOTICE.md).
+
+For the guides and settings in one file, read [llms-full.txt](llms-full.txt).
+
+## Start
+- [README](README.md): what this is and how to use it
+- [AGENTS](AGENTS.md): commands and rules for AI agents
+- [Architecture](docs/architecture.md): how the parts fit, and where AI is and isn't used
+- [Build order](docs/build-order.md): what to build first
+- [Guardrails](docs/guardrails.md): autonomy levels, approvals, key separation
+
+## Skills
+- [daily-gtm-run](skills/daily-gtm-run/SKILL.md): the full routine, in order
+- [adapt-to-my-company](skills/adapt-to-my-company/SKILL.md): set it up with your own data
+- [account-deanonymization](skills/account-deanonymization/SKILL.md): match visits to companies
+- [abm-scoring](skills/abm-scoring/SKILL.md): fit, engagement and intent score
+- [abm-tagging](skills/abm-tagging/SKILL.md): tiers, segments, stages, plays
+- [dynamic-audiences](skills/dynamic-audiences/SKILL.md): audience sync on five platforms
+- [creative-refresh](skills/creative-refresh/SKILL.md): is this ad tired?
+- [creative-production](skills/creative-production/SKILL.md): write and lint ad copy
+- [launch-qa](skills/launch-qa/SKILL.md): pre-launch checks
+- [budget-pacing](skills/budget-pacing/SKILL.md): month-end projection and capped moves
+- [anomaly-triage](skills/anomaly-triage/SKILL.md): spend spikes and broken tracking
+- [search-term-triage](skills/search-term-triage/SKILL.md): negatives and new keywords
+- [pipeline-reporting](skills/pipeline-reporting/SKILL.md): sourced and influenced pipeline
+
+## Reference
+- [Platform notes](docs/platform-notes.md): API facts with sources, checked December 2026
+- [Run on Hermes](docs/run-on-hermes.md): schedule the agents
+- [Scoring SQL](warehouse/03_scoring.sql): the ClickHouse version
+- [Prompts](prompts/README.md): prompts to paste

@@ -1,0 +1,5 @@
+# A single IP-to-company provider has to be at least this sure before we believe it on its own.
+single_provider_min_confidence = 0.80
+
+free_email_domains = ["gmail.com", "outlook.com", "hotmail.com", "yahoo.com", "icloud.com", "proton.me"]
+own_domains = ["lanternbase.example"]

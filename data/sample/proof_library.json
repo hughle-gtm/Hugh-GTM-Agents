@@ -1,0 +1,20 @@
+[
+  {
+    "id": "everline-mttr",
+    "claim": "Everline cut time to respond by 38% in 90 days",
+    "source": "Signed customer story, Oct 2026",
+    "approved": true
+  },
+  {
+    "id": "downtime-survey",
+    "claim": "61% of 420 engineers surveyed were paged at night last month",
+    "source": "Lanternbase survey, Sep 2026",
+    "approved": true
+  },
+  {
+    "id": "summit-savings",
+    "claim": "Summit Cart saved $210000 a year",
+    "source": "Sales call notes, not cleared with the customer",
+    "approved": false
+  }
+]

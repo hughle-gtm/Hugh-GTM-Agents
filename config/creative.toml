@@ -1,0 +1,37 @@
+[fatigue]
+window_days = 7
+min_impressions = 3000          # per window
+refresh_drop_pct = 30
+min_z = 2.0                     # about 97.5% confident the drop is real
+
+[fatigue.max_frequency_7d]      # planning values, not platform rules
+linkedin = 4.0
+meta = 3.5
+stackadapt = 7.0
+reddit = 4.0
+
+[lint]
+max_similarity = 0.6
+banned_phrases = ["best", "guaranteed", "world-class", "revolutionary", "game-changing", "#1", "unlock", "seamless"]
+
+# Character limits. Google RSA values are hard limits. The others are display-safe lengths (longer copy is
+# accepted but gets cut off), so check each platform's current spec before you rely on them.
+[lint.limits.google_rsa]
+headline = 30
+description = 90
+path = 15
+
+[lint.limits.linkedin_single_image]
+intro = 150
+headline = 70
+
+[lint.limits.meta_feed]
+primary = 125
+headline = 40
+
+[lint.limits.reddit_promoted]
+headline = 150
+
+[lint.limits.stackadapt_native]
+headline = 55
+body = 120

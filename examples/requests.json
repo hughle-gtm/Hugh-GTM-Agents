@@ -1,0 +1,197 @@
+[
+  {
+    "proposal": "7b087c633d",
+    "method": "POST",
+    "url": "https://api.linkedin.com/rest/dmpSegments/{segment_id of li-air-cover}/companies",
+    "headers": {
+      "LinkedIn-Version": "202611",
+      "X-Restli-Protocol-Version": "2.0.0",
+      "X-RestLi-Method": "BATCH_CREATE"
+    },
+    "body": {
+      "elements": [
+        {
+          "action": "ADD",
+          "companyWebsiteDomain": "bluefinpayments.example"
+        },
+        {
+          "action": "ADD",
+          "companyWebsiteDomain": "hollishealth.example"
+        }
+      ]
+    },
+    "checked": "confirm field names and batch size"
+  },
+  {
+    "proposal": "7480fa6210",
+    "method": "POST",
+    "url": "https://datamanager.googleapis.com/v1/audienceMembers:remove",
+    "headers": {},
+    "body": {
+      "destinations": [
+        {
+          "operatingAccount": {
+            "accountType": "GOOGLE_ADS",
+            "accountId": "{customer_id}"
+          },
+          "productDestinationId": "{user_list_id of ga-warm-contacts}"
+        }
+      ],
+      "audienceMembers": [
+        {
+          "userData": {
+            "userIdentifiers": [
+              {
+                "emailAddress": "901a01074c9fd84b08695fef52ee852753eea0bba3da107cef4212b213b240d1"
+              }
+            ]
+          }
+        }
+      ],
+      "encoding": "HEX",
+      "validateOnly": true
+    },
+    "checked": "top-level fields matched to docs Dec 2026; confirm the nested ones"
+  },
+  {
+    "proposal": "5256883ba1",
+    "method": "POST",
+    "url": "https://graph.facebook.com/v25.0/{audience_id of meta-displace}/users",
+    "headers": {},
+    "body": {
+      "payload": {
+        "schema": [
+          "EMAIL"
+        ],
+        "data": [
+          [
+            "60b3f8c929e1b262a822365a7b9df307e5264f88cffcc075765786d419a1a201"
+          ],
+          [
+            "7d05f45eb9429ef2524efcb21666c9ced16aa85e2a34f63f73b0c8f631fd30a5"
+          ],
+          [
+            "9f5827dffa8a4bc2cdfe3daca36492524f24f8b41849726ffe28c7c4db708908"
+          ],
+          [
+            "b09c0a6aa8cc87a3413507f6fdeb61aa4fce580b5f6e5bb2e67a5adbde28081c"
+          ],
+          [
+            "e62fe69a01a24f8dc6f5a7ca8962f913923803cba41029b312fb56be6a73cd44"
+          ]
+        ]
+      }
+    },
+    "checked": "matched to docs Dec 2026"
+  },
+  {
+    "proposal": "7ffc0d6686",
+    "method": "POST",
+    "url": "https://googleads.googleapis.com/v26/customers/{customer_id}/campaignCriteria:mutate",
+    "headers": {},
+    "body": {
+      "operations": [
+        {
+          "create": {
+            "campaign": "customers/{customer_id}/campaigns/1001",
+            "negative": true,
+            "keyword": {
+              "text": "jobs",
+              "matchType": "PHRASE"
+            }
+          }
+        }
+      ],
+      "validateOnly": true
+    },
+    "checked": "check against current reference"
+  },
+  {
+    "proposal": "8692de3fd7",
+    "method": "POST",
+    "url": "https://googleads.googleapis.com/v26/customers/{customer_id}/campaignCriteria:mutate",
+    "headers": {},
+    "body": {
+      "operations": [
+        {
+          "create": {
+            "campaign": "customers/{customer_id}/campaigns/1001",
+            "negative": true,
+            "keyword": {
+              "text": "free",
+              "matchType": "PHRASE"
+            }
+          }
+        }
+      ],
+      "validateOnly": true
+    },
+    "checked": "check against current reference"
+  },
+  {
+    "proposal": "e5da0909f4",
+    "method": "POST",
+    "url": "https://googleads.googleapis.com/v26/customers/{customer_id}/campaignCriteria:mutate",
+    "headers": {},
+    "body": {
+      "operations": [
+        {
+          "create": {
+            "campaign": "customers/{customer_id}/campaigns/1001",
+            "negative": true,
+            "keyword": {
+              "text": "fire department incident command",
+              "matchType": "EXACT"
+            }
+          }
+        }
+      ],
+      "validateOnly": true
+    },
+    "checked": "check against current reference"
+  },
+  {
+    "proposal": "0126501db4",
+    "method": "POST",
+    "url": "https://googleads.googleapis.com/v26/customers/{customer_id}/campaignCriteria:mutate",
+    "headers": {},
+    "body": {
+      "operations": [
+        {
+          "create": {
+            "campaign": "customers/{customer_id}/campaigns/1001",
+            "negative": true,
+            "keyword": {
+              "text": "definition",
+              "matchType": "PHRASE"
+            }
+          }
+        }
+      ],
+      "validateOnly": true
+    },
+    "checked": "check against current reference"
+  },
+  {
+    "proposal": "cb7de61864",
+    "method": "POST",
+    "url": "https://googleads.googleapis.com/v26/customers/{customer_id}/campaignCriteria:mutate",
+    "headers": {},
+    "body": {
+      "operations": [
+        {
+          "create": {
+            "campaign": "customers/{customer_id}/campaigns/1001",
+            "negative": true,
+            "keyword": {
+              "text": "security incident response retainer",
+              "matchType": "EXACT"
+            }
+          }
+        }
+      ],
+      "validateOnly": true
+    },
+    "checked": "check against current reference"
+  }
+]
